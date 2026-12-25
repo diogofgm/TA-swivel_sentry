@@ -1,8 +1,8 @@
-# Swivel PINsafe Add-on for Splunk
+# Swivel Secure AuthControl Sentry Add-on for Splunk
 
 ## System requirements
-- Swivel PINsafe
-- Splunk 7.0 or newer
+- Swivel Secure AuthControl Sentry 4.x
+- Splunk 8.0 or newer
 
 ## Installation
 Install the add-on on:
@@ -12,26 +12,26 @@ Heavy Forwaders - Needed for index time operations in case the syslog flow is ta
 
 ## Configuration
 ### Splunk
-- Configure a new index (e.g. pinsafe) for the new logs
+- Configure a new index (e.g. swivel) for the new logs
 
 #### Receiving syslogs on Splunk
 NOTE: Its recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, etc)
-- Configure new UDP port (e.g. 514) pointing to the new index using the "pinsafe" sourcetype
+- Configure new UDP port (e.g. 514) pointing to the new index using the "sentry" sourcetype
 
 #### Monitoring log files
-- Configure a new file monitor input pointing to the new index using the "pinsafe" sourcetype
+- Configure a new file monitor input pointing to the new index using the "sentry" sourcetype
 
-### PINsafe
+### AuthControl Sentry
 - Configure syslog outputs
-For more information please refer to [PINsafe documentation](https://kb.swivelsecure.com/w/index.php/Splunk).
+For more information please refer to [Swivel Secure documentation](https://kb.swivelsecure.com/w/index.php/Splunk).
 
 ## Troubleshooting
 
 
 ## Support
-You can file bug reports on our [GitHub issue tracker](https://github.com/diogofgm/TA-pinsafe/issues) and they will be addressed as soon as possible.
+You can file bug reports on our [GitHub issue tracker](https://github.com/diogofgm/TA-swivel_sentry/issues) and they will be addressed as soon as possible.
 **Support is a volunteer effort** and there is no guaranteed response time.
 
 
 ## Online documentation
-http://ta-pinsafe.readthedocs.org
+https://diogofgm.github.io/TA-swivel_sentry/
