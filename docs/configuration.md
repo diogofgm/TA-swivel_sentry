@@ -13,19 +13,23 @@ nav_order: 5
 
 ### Receiving syslogs on Splunk
 
-NOTE: Its recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, SC4S, etc).
+{: .important }
+> It's recommended to use a separate and dedicated syslog solution (e.g. rsyslog, syslog-ng, SC4S, etc).
 
-- Configure new TCP port (e.g. 514) pointing to the new index using the "swivel" sourcetype
+- Configure new UDP port (e.g. 514) pointing to the new index using the "sentry" sourcetype
 
 ```
 [udp://<ip_address>:<port>]
 connection_host = ip
 index = swivel
-sourcetype = swivel
+sourcetype = sentry
 disabled = 0
 
 ```
 
 
 ### Monitoring log files
-- Configure a new file monitor input pointing to the new index using the "swivel" sourcetype
+- Configure a new file monitor input pointing to the new index using the "sentry" sourcetype
+
+{: .note }
+> For events with an RFC 5424 style timestamp use the `sentry:rfc5424` sourcetype instead.
